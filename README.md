@@ -1,10 +1,10 @@
-<img src="./header-image.png" width="75%">
+<img src="./banner.png" width="70%">
 
 <a href="https://u8views.com/github/meenbeese"><img src="https://u8views.com/api/v1/github/profiles/114044633/views/day-week-month-total-count.svg"></a>
 
 ## 📖 About Me
 
-I am a passionate developer and student from Canada interested in web development and artificial intelligence. I love programming and contributing to open source projects in my free time. I am always eager to learn new technologies and collaborate with others in the ever-growing tech community in the hope of improving everyone's lives through technology.
+I am a passionate student and developer from Canada, interested in web development and artificial intelligence. I love programming and contributing to open source projects in my free time. I am eager to learn new technologies and collaborate with others in the ever-growing tech community in the hope of improving everyone's lives through technology.
 
 ## 💪 Skills
 
@@ -26,6 +26,7 @@ I am a passionate developer and student from Canada interested in web developmen
 [![Flask](https://go-skill-icons.vercel.app/api/icons?i=flask)](https://palletsprojects.com/projects/flask)
 [![FastAPI](https://go-skill-icons.vercel.app/api/icons?i=fastapi)](https://fastapi.tiangolo.com/)
 [![Firebase](https://go-skill-icons.vercel.app/api/icons?i=firebase)](https://firebase.google.com)
+[![Supabase](https://go-skill-icons.vercel.app/api/icons?i=supabase)](https://supabase.com)
 
 ### Database
 
@@ -34,7 +35,7 @@ I am a passionate developer and student from Canada interested in web developmen
 [![MongoDB](https://go-skill-icons.vercel.app/api/icons?i=mongo)](https://www.mongodb.com/)
 [![Prisma](https://go-skill-icons.vercel.app/api/icons?i=prisma)](https://www.prisma.io)
 
-### Build Tools
+### Tooling
 
 [![Vite](https://go-skill-icons.vercel.app/api/icons?i=vite)](https://vite.dev)
 [![Rollup](https://go-skill-icons.vercel.app/api/icons?i=rollup)](https://rollupjs.org)
@@ -44,14 +45,15 @@ I am a passionate developer and student from Canada interested in web developmen
 ### DevOps
 
 [![Docker](https://go-skill-icons.vercel.app/api/icons?i=docker)](https://www.docker.com)
+[![Kubernetes](https://go-skill-icons.vercel.app/api/icons?i=kubernetes)](https://kubernetes.io)
 [![Git](https://go-skill-icons.vercel.app/api/icons?i=git)](https://git-scm.com)
 [![GitHub](https://go-skill-icons.vercel.app/api/icons?i=github)](https://github.com)
-[![VSCode](https://go-skill-icons.vercel.app/api/icons?i=vscode)](https://code.visualstudio.com)
-[![PowerShell](https://go-skill-icons.vercel.app/api/icons?i=powershell)](https://learn.microsoft.com/en-us/powershell/)
+[![Zed](https://go-skill-icons.vercel.app/api/icons?i=zed)](https://zed.dev)
 [![Bash](https://go-skill-icons.vercel.app/api/icons?i=bash)](https://www.gnu.org/software/bash/)
+[![PowerShell](https://go-skill-icons.vercel.app/api/icons?i=powershell)](https://learn.microsoft.com/en-us/powershell/)
 
-## 📥 Contact Me
+## 🌐 Stay in Touch
 
 [![Proton Mail](https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:kuzeybilgin@proton.me)
-[![Signal](https://img.shields.io/badge/Signal-3B45FD?style=for-the-badge&logo=signal&logoColor=white)](https://signal.me/#eu/CnwK7vX25Zkyg13ApVzKwOmU7IKQeyZ2NLS56QK7098yFuJdGN5FnLQ_qH2dHDyA)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/781235909776506890)
+[![LiberaPay](https://img.shields.io/badge/Liberapay-%23F6C915.svg?style=for-the-badge&logo=liberapay&logoColor=black)](https://liberapay.com/meenbeese)
